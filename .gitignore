@@ -1,0 +1,29 @@
+# Зависимости и сборки
+node_modules/
+.expo/
+dist/
+web-build/
+android/
+ios/
+*.apk
+*.aab
+*.ipa
+
+# Переменные окружения и секреты
+.env
+.env.local
+.env.*.local
+*.key
+*.keystore
+*.jks
+*.p8
+*.p12
+*.mobileprovision
+
+# Временные файлы и кеш
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
